@@ -5,6 +5,16 @@ This section will include the milestone for defining/updating the usage script o
 *Note:* The YAML file is intended to enable a human-readable format. To check the updated version of your `script.yaml`, make sure to run the `avid-covider/tools/yaml_to_json.py` compiler and to include both `script.yaml` and `script.json` in your commit and pull request.
 
 ## Data Structure Guide
-Version:
-Records / Values:
+Version: 1.0.1 (Start date: March 24, 2020)
+| Record | type| Values | comments|
+|---|----|----| ----| 
+| age | number | | |
+| sex | string | "male", "female"| |
+| city_town | string | [free_text] | |
+| street | string | [free_text] | |
+| preconditions-diseases | | "chronic_diabetes"<br> "chronic_hypertension"<br>"chronic_ischemic_heart_disease_or_stroke"<br>"chronic_lung_disease"<br>"chronice_cancer"<br>"chronic_kidney_failure"<br>|
 
+Version: 0.2.1
+Records / Values:
+| Record | type| Values | comments|
+|---|----|----| ----| 
