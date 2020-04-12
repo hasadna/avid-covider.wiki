@@ -15,10 +15,12 @@ This section will include the milestone for defining/updating the usage script o
 | street | string | [free_text] | |
 | preconditions-diseases | | "chronic_diabetes"<br> "chronic_hypertension"<br>"chronic_ischemic_heart_disease_or_stroke"<br>"chronic_lung_disease"<br>"chronice_cancer"<br>"chronic_kidney_failure"<br>|
 | alias | dynamic string template |  "[gender] {{age}} from {{street}} {{city_town}}" | translateable content |
+| dateFirstReport | string | DateTime | |
+| engagementSource | string | | depends on the referral link `source` parameter (i.e. URL://?source=email)|
 | medical_staff_member | stsring | "true" / "false" | does the reporter works in a medical staff | | 
-|precondprecondition.* |
-|insulation.*|
-|exposure.*|
+|precondition.* | boolean | true / false | reporter's health precondition | list of fields: chronic_diabetes, chronic_hypertension, chronic_ischemic_heart_disease_or_stroke, chronic_lung_disease, chronic_cancer, chronic_kidney_failure, chronic_immune_system_suppression | 
+| precondition_smoking | string | "daily_smoer"/"short_past_smoker"/"long_past_smoker"| reporter's smoking report (current, short term past smoker, long term past smoker) |
+|exposure_status| string | 
 | general_feeling|
 
 
