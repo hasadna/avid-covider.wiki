@@ -1,11 +1,4 @@
-## Edit Script (script.yaml)
-
-This section will include the milestone for defining/updating the usage script on [https://github.com/hasadna/avid-covider/blob/master/scripts/script.yaml](https://github.com/hasadna/avid-covider/blob/master/scripts/script.yaml)
-
-*Note:* The YAML file is intended to enable a human-readable format. 
-It is a good practice to run the `avid-covider/tools/yaml_to_json.py` compiler before merging a script, to ensure the script structure. 
-
-## Data Structure Guide
+### Version: 2.5.6
 
 | Record | type| Values | comments|
 |---|----|----| ----| 
