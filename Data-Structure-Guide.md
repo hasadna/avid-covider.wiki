@@ -11,8 +11,14 @@
 | numPreviousReports | integer | how many previous reports were sent for the reporter from the device ||
 | engagementSource | string | | depends on the referral link `source` parameter (i.e. URL://?source=email)|
 | medical_staff_member | string | "true" / "false" | does the reporter works in a medical staff | | 
-|preconditions_received | string | "true" / "false" | does the record include previous info of the reporter's precondition |
-|precondition_* | string | "true" / "false" | reporter's health precondition, list of fields (variables): chronic_diabetes, chronic_hypertension, chronic_ischemic_heart_disease_or_stroke, chronic_lung_disease, chronic_cancer, chronic_kidney_failure, chronic_immune_system_suppression | 
+|preconditions_received | boolean | true / false | does the record include previous info of the reporter's precondition |
+| precondition_chronic_diabetes | boolean | true / false | |
+| precondition_chronic_hypertension | boolean | true / false | |
+| precondition_chronic_ischemic_heart_disease_or_stroke | boolean | true / false | |
+| precondition_chronic_lung_disease | boolean | true / false | |
+| precondition_chronic_cancer | boolean | true / false | |
+| precondition_chronic_kidney_failure | boolean | true / false | |
+| precondition_chronic_immune_system_suppression | boolean | true / false | |
 | precondition_smoking | string | "daily_smoker"/"short_past_smoker"/"long_past_smokre" / "never"| reporter's smoking report (current, short term past smoker, long term past smoker - typo to be fixed in future version) |
 |exposure_status| string: insulation / diagnosed / insulation_with_family | reporter's exposure status |
 |insulation_start_date | string | [yyyy-MM-dd] | reported date of the current insulation | |
@@ -37,8 +43,8 @@
 |symptoms_headache | boolean | true / false | | 
 | met_above_18 | integer | 0 - 99 | | how many people (adults) the reporter meet in the last day
 | met_under_18 | integer | 0 - 99 | | how many people (minors) the reporter meet in the last day
-| served_public_last_fortnight | string | "true" / "false" | did the reporter served a group of 10 during the last two weeks | see the `save_public_service_data` helper method to understand the relevant logic |
+| served_public_last_fortnight | boolean | true / false | did the reporter served a group of 10 during the last two weeks | see the `save_public_service_data` helper method to understand the relevant logic |
 |layout | string | "mobile" / "desktop" | the device/layout type for submission |
 | locale | string | [language abbreviation] | the UI language used for submission |
-| notificationsEnabled| string | "true" / "false" | whether the user enabled browser reminder notification |
+| notificationsEnabled| boolean | true / false | whether the user enabled browser reminder notification |
 | version | string | | the site/data version on submission (Major.Minor.Patch)|
