@@ -1,4 +1,4 @@
-### local variables (not sent to DB)
+### Version: 2.5.6
 
 | Record | type| Values | comments|
 |---|----|----| ----| 
