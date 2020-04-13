@@ -21,8 +21,20 @@
 | insulation_patient_number | string | | the patient number of the approved covid patient met with the reporter 
 | insulation_exposure_date | string | [yyyy-MM-dd]  | the date of the reporter's meeting with an approved covid patient|
 | general_feeling| string | "feel_good" / "feel_bad" | | reporter's general feeling |
-| temperature | float | 35 - 43 (0.1 scale) | | 
-| symptoms_* | string | "true" / "false" | reporter's health symptoms, list of fields (variables): sore_throat, breath_shortness, diarrhea, nausea_and_vomiting, chills, confusion, tiredness_or_fatigue, smell_taste_loss, symptoms_clogged_nose, symptoms_dry_cough, symptoms_moist_cough, muscles_pain, headache |
+|temperature | float | 35 - 43 (0.1 scale) | |
+|symptoms_sore_throat | boolean | true / false | | 
+|symptoms_breath_shortness | boolean | true / false | | 
+|symptoms_diarrhea | boolean | true / false | | 
+|symptoms_nausea_and_vomiting | boolean | true / false | | 
+|symptoms_chills | boolean | true / false | | 
+|symptoms_confusion | boolean | true / false | | 
+|symptoms_tiredness_or_fatigue | boolean | true / false | | 
+|symptoms_smell_taste_loss | boolean | true / false | | 
+|symptoms_clogged_nose | boolean | true / false | | 
+|symptoms_dry_cough | boolean | true / false | | 
+|symptoms_moist_cough | boolean | true / false | | 
+|symptoms_muscles_pain | boolean | true / false | | 
+|symptoms_headache | boolean | true / false | | 
 | met_above_18 | integer | 0 - 99 | | how many people (adults) the reporter meet in the last day
 | met_under_18 | integer | 0 - 99 | | how many people (minors) the reporter meet in the last day
 | served_public_last_fortnight | string | "true" / "false" | did the reporter served a group of 10 during the last two weeks | see the `save_public_service_data` helper method to understand the relevant logic |
