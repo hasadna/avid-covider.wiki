@@ -13,7 +13,7 @@
 | medical_staff_member | string | "true" / "false" | does the reporter works in a medical staff | | 
 |preconditions_received | string | "true" / "false" | does the record include previous info of the reporter's precondition |
 |precondition_* | string | "true" / "false" | reporter's health precondition, list of fields (variables): chronic_diabetes, chronic_hypertension, chronic_ischemic_heart_disease_or_stroke, chronic_lung_disease, chronic_cancer, chronic_kidney_failure, chronic_immune_system_suppression | 
-| precondition_smoking | string | "daily_smoker"/"short_past_smoker"/"long_past_smoker" / "never"| reporter's smoking report (current, short term past smoker, long term past smoker) |
+| precondition_smoking | string | "daily_smoker"/"short_past_smoker"/"long_past_smokre" / "never"| reporter's smoking report (current, short term past smoker, long term past smoker - typo to be fixed in future version) |
 |exposure_status| string: insulation / diagnosed / insulation_with_family | reporter's exposure status |
 |insulation_start_date | string | [yyyy-MM-dd] | reported date of the current insulation | |
 | insulation_reason | string | 'back-from-abroad' / 'contact-with-patient' /  'has_symptoms' / 'voluntary'|| reported reason for insutlation status, if relevant | 
