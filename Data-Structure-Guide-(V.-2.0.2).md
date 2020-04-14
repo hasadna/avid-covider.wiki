@@ -1,6 +1,6 @@
 [Release Date](https://github.com/hasadna/avid-covider/releases/tag/2.0.2): March 30 2020
 
-[Scrip](https://github.com/hasadna/avid-covider/blob/2.0.2/scripts/script.yaml)
+[Script](https://github.com/hasadna/avid-covider/blob/2.0.2/scripts/script.yaml)
 
 | key                                                   | field_type | 
 |-------------------------------------------------------|------------| 
