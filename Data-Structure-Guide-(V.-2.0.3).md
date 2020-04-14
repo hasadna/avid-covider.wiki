@@ -1,3 +1,4 @@
+[Release Date](https://github.com/hasadna/avid-covider/releases/tag/2.0.3): Apr 1 2020
 | key                                                   | field_type | 
 |-------------------------------------------------------|------------| 
 | age                                                   | string     | 
