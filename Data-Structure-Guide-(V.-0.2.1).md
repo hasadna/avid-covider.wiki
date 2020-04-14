@@ -1,4 +1,4 @@
-Release Date: March 23, 2020
+[Release Date](https://github.com/hasadna/avid-covider/releases/tag/0.2.1): March 23, 2020
 
 | key                                      | field_type | 
 |------------------------------------------|------------| 
