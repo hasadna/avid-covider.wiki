@@ -18,5 +18,5 @@
    * [2.2.2](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-2.2.2))
    * [2.5.4](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-2.5.4))
    * [2.5.5](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-2.5.5))
-   * [2.5.5](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-2.5.6))
+   * [2.5.6](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-2.5.6))
 * [Local Storage Guide](https://github.com/hasadna/avid-covider/wiki/local-variables-(not-sent-to-DB))
