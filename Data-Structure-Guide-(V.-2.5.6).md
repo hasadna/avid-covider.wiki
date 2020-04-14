@@ -1,4 +1,7 @@
 [Release Date](https://github.com/hasadna/avid-covider/releases/tag/2.5.6): Apr 10 2020
+
+[Script updates](https://github.com/hasadna/avid-covider/compare/2.5.6...master#diff-a705d74a11ad98d6411b38ab3486b68e)
+
 | key                                                                         | field_type | Values                                                                   | Comment                                                                    | 
 |-----------------------------------------------------------------------------|------------|--------------------------------------------------------------------------|----------------------------------------------------------------------------| 
 | age                                                                         | string     | 0-120                                                                    |                                                                            | 
