@@ -1,6 +1,6 @@
 [Release Date](https://github.com/hasadna/avid-covider/releases/tag/2.5.6): Apr 10 2020
 
-[Script updates](https://github.com/hasadna/avid-covider/compare/2.5.6...master#diff-a705d74a11ad98d6411b38ab3486b68e)
+[Script](https://github.com/hasadna/avid-covider/blob/5e1d8ea0788e0a445e3e75f018080e2a940e7079/scripts/script.yaml)
 
 | key                                                                         | field_type | Values                                                                   | Comment                                                                    | 
 |-----------------------------------------------------------------------------|------------|--------------------------------------------------------------------------|----------------------------------------------------------------------------| 
