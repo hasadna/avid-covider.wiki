@@ -1,4 +1,5 @@
 [Release Date](https://github.com/hasadna/avid-covider/releases/tag/2.5.5): Apr 10 2020
+[Script](https://github.com/hasadna/avid-covider/blob/2.5.5/scripts/script.yaml)
 | key                                                   | field_type | 
 |-------------------------------------------------------|------------| 
 | age                                                   | string     | 
