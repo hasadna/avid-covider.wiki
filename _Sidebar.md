@@ -1,4 +1,4 @@
-[Current Version: 2.5.6](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-2.5.6))
+[DB Versions Summary Table](https://github.com/hasadna/avid-covider/wiki/DB-Versions-Summary-Table)
 * V. 0.x.x
   * [0.1.0](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-0.1.0))
   * [0.2.0](https://github.com/hasadna/avid-covider/wiki/Data-Structure-Guide-(V.-0.2.0))
